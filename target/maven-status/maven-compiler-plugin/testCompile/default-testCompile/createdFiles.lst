@@ -1,0 +1,10 @@
+NegativeNoDirectorTest.class
+NegativeIncompatibleRolesTest.class
+NegativeNoAccountantTest.class
+NegativeCleaningFreelancerTest.class
+NegativeInvalidRolesTest.class
+NegativeNoManagerTest.class
+NegativeNoResourcesTest.class
+NegativeOverworkTest.class
+NegativeNoSuitableEmployeesTest.class
+NegativeEmptyOfficeTest.class

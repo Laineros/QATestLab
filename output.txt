@@ -1,0 +1,156 @@
+List of Employee in office (76pcs.): 
+EmployeeName-1, type=Director with list positions: [Director, Manager]
+EmployeeName-2, type=Accountant with list positions: [Accountant]
+EmployeeName-3, type=Manager with list positions: [Manager]
+EmployeeName-4, type=Cleaner with list positions: [Cleaner]
+EmployeeName-5, type=Designer with list positions: [Designer, Tester]
+EmployeeName-6, type=Director with list positions: [Director]
+EmployeeName-7, type=Designer with list positions: [Designer, Manager, Tester]
+EmployeeName-8, type=Programmer with list positions: [Manager, Programmer]
+EmployeeName-9, type=Designer with list positions: [Designer]
+EmployeeName-10, type=Tester with list positions: [Tester]
+EmployeeName-11, type=Accountant with list positions: [Accountant]
+EmployeeName-12, type=Tester with list positions: [Tester]
+EmployeeName-13, type=Programmer with list positions: [Manager, Programmer]
+EmployeeName-14, type=Cleaner with list positions: [Cleaner]
+EmployeeName-15, type=Designer with list positions: [Designer]
+EmployeeName-16, type=Tester with list positions: [Designer, Tester]
+EmployeeName-17, type=Designer with list positions: [Designer, Tester]
+EmployeeName-18, type=Accountant with list positions: [Accountant]
+EmployeeName-19, type=Cleaner with list positions: [Cleaner]
+EmployeeName-20, type=Designer with list positions: [Designer]
+EmployeeName-21, type=Tester with list positions: [Tester]
+EmployeeName-22, type=Cleaner with list positions: [Cleaner]
+EmployeeName-23, type=Tester with list positions: [Designer, Manager, Tester, Programmer]
+EmployeeName-24, type=Director with list positions: [Director]
+EmployeeName-25, type=Accountant with list positions: [Accountant]
+EmployeeName-26, type=Accountant with list positions: [Accountant]
+EmployeeName-27, type=Programmer with list positions: [Manager, Tester, Programmer]
+EmployeeName-28, type=Tester with list positions: [Designer, Tester]
+EmployeeName-29, type=Cleaner with list positions: [Cleaner]
+EmployeeName-30, type=Programmer with list positions: [Manager, Tester, Programmer]
+EmployeeName-31, type=Designer with list positions: [Designer, Tester]
+EmployeeName-32, type=Designer with list positions: [Designer]
+EmployeeName-33, type=Tester with list positions: [Tester, Programmer]
+EmployeeName-34, type=Manager with list positions: [Accountant, Manager]
+EmployeeName-35, type=Director with list positions: [Director]
+EmployeeName-36, type=Cleaner with list positions: [Cleaner]
+EmployeeName-37, type=Manager with list positions: [Designer, Manager, Tester, Programmer]
+EmployeeName-38, type=Programmer with list positions: [Designer, Programmer]
+EmployeeName-39, type=Manager with list positions: [Director, Manager]
+EmployeeName-40, type=Tester with list positions: [Designer, Manager, Tester, Programmer]
+EmployeeName-41, type=Cleaner with list positions: [Cleaner]
+EmployeeName-42, type=Cleaner with list positions: [Cleaner]
+EmployeeName-43, type=Manager with list positions: [Manager, Programmer]
+EmployeeName-44, type=Cleaner with list positions: [Cleaner]
+EmployeeName-45, type=Accountant with list positions: [Accountant]
+EmployeeName-46, type=Cleaner with list positions: [Cleaner]
+EmployeeName-47, type=Cleaner with list positions: [Cleaner]
+EmployeeName-48, type=Manager with list positions: [Manager, Tester]
+EmployeeName-49, type=Director with list positions: [Director]
+EmployeeName-50, type=Tester with list positions: [Tester]
+EmployeeName-51, type=Programmer with list positions: [Programmer]
+EmployeeName-52, type=Programmer with list positions: [Programmer]
+EmployeeName-53, type=Manager with list positions: [Designer, Manager, Tester]
+EmployeeName-54, type=Programmer with list positions: [Programmer]
+EmployeeName-55, type=Designer with list positions: [Designer, Tester]
+EmployeeName-56, type=Designer with list positions: [Designer]
+EmployeeName-57, type=Tester with list positions: [Tester]
+EmployeeName-58, type=Manager with list positions: [Manager, Programmer]
+EmployeeName-59, type=Tester with list positions: [Tester]
+EmployeeName-60, type=Accountant with list positions: [Accountant]
+EmployeeName-61, type=Designer with list positions: [Designer]
+EmployeeName-62, type=Programmer with list positions: [Programmer]
+EmployeeName-63, type=Director with list positions: [Director]
+EmployeeName-64, type=Tester with list positions: [Designer, Tester, Programmer]
+EmployeeName-65, type=Manager with list positions: [Designer, Manager, Programmer]
+EmployeeName-66, type=Manager with list positions: [Manager]
+EmployeeName-67, type=Tester with list positions: [Designer, Tester, Programmer]
+EmployeeName-68, type=Tester with list positions: [Manager, Tester]
+EmployeeName-69, type=Tester with list positions: [Tester, Programmer]
+EmployeeName-70, type=Tester with list positions: [Tester]
+EmployeeName-71, type=Director with list positions: [Director]
+EmployeeName-72, type=Designer with list positions: [Designer]
+EmployeeName-73, type=Manager with list positions: [Manager, Programmer]
+EmployeeName-74, type=Accountant with list positions: [Accountant]
+EmployeeName-75, type=Director with list positions: [Director]
+EmployeeName-76, type=Designer with list positions: [Designer, Tester, Programmer]
+Salary month report 07.2016
+EmployeeName-1, type=Director has salary = 10000$, work time = 95h:31m
+EmployeeName-2, type=Accountant has salary = 5000$, work time = 161h:59m
+EmployeeName-3, type=Manager has salary = 4000$, work time = 159h:51m
+EmployeeName-4, type=Cleaner has salary = 2407,75$, work time = 176h:41m
+EmployeeName-5, type=Designer has salary = 5707,56$, work time = 178h:06m
+EmployeeName-6, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-7, type=Designer has salary = 4961,31$, work time = 176h:22m
+EmployeeName-8, type=Programmer has salary = 5190,59$, work time = 175h:46m
+EmployeeName-9, type=Designer has salary = 5371,9$, work time = 165h:07m
+EmployeeName-10, type=Tester has salary = 4562,18$, work time = 170h:11m
+EmployeeName-11, type=Accountant has salary = 5000$, work time = 140h:33m
+EmployeeName-12, type=Tester has salary = 4014,82$, work time = 155h:20m
+EmployeeName-13, type=Programmer has salary = 4407,32$, work time = 173h:54m
+EmployeeName-14, type=Cleaner has salary = 2236,78$, work time = 169h:47m
+EmployeeName-15, type=Designer has salary = 4849,78$, work time = 144h:38m
+EmployeeName-16, type=Tester has salary = 4613,19$, work time = 154h:03m
+EmployeeName-17, type=Designer has salary = 4252,08$, work time = 141h:50m
+EmployeeName-18, type=Accountant has salary = 5000$, work time = 123h:52m
+EmployeeName-19, type=Cleaner has salary = 2028,01$, work time = 153h:51m
+EmployeeName-20, type=Designer has salary = 3653,66$, work time = 114h:02m
+EmployeeName-21, type=Tester has salary = 3199,42$, work time = 123h:04m
+EmployeeName-22, type=Cleaner has salary = 1813,06$, work time = 136h:57m
+EmployeeName-23, type=Tester has salary = 4408,98$, work time = 173h:13m
+EmployeeName-24, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-25, type=Accountant has salary = 5000$, work time = 98h:04m
+EmployeeName-26, type=Accountant has salary = 5000$, work time = 76h:40m
+EmployeeName-27, type=Programmer has salary = 3723,76$, work time = 159h:23m
+EmployeeName-28, type=Tester has salary = 3726,47$, work time = 126h:33m
+EmployeeName-29, type=Cleaner has salary = 1618,1$, work time = 124h:31m
+EmployeeName-30, type=Programmer has salary = 3795,52$, work time = 149h:39m
+EmployeeName-31, type=Designer has salary = 3091,08$, work time = 106h:17m
+EmployeeName-32, type=Designer has salary = 2233,38$, work time = 70h:58m
+EmployeeName-33, type=Tester has salary = 4410,9$, work time = 139h:24m
+EmployeeName-34, type=Manager has salary = 4000$, work time = 125h:40m
+EmployeeName-35, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-36, type=Cleaner has salary = 1477,81$, work time = 114h:34m
+EmployeeName-37, type=Manager has salary = 7108,5$, work time = 129h:55m
+EmployeeName-38, type=Programmer has salary = 4039,02$, work time = 124h:35m
+EmployeeName-39, type=Manager has salary = 4000$, work time = 68h:08m
+EmployeeName-40, type=Tester has salary = 2689,56$, work time = 123h:09m
+EmployeeName-41, type=Cleaner has salary = 1134,63$, work time = 86h:34m
+EmployeeName-42, type=Cleaner has salary = 854,55$, work time = 65h:40m
+EmployeeName-43, type=Manager has salary = 6034,56$, work time = 94h:40m
+EmployeeName-44, type=Cleaner has salary = 645,07$, work time = 49h:30m
+EmployeeName-45, type=Accountant has salary = 5000$, work time = 47h:46m
+EmployeeName-46, type=Cleaner has salary = 377,42$, work time = 26h:46m
+EmployeeName-47, type=Cleaner has salary = 264,22$, work time = 17h:10m
+EmployeeName-48, type=Manager has salary = 5213,54$, work time = 80h:25m
+EmployeeName-49, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-50, type=Tester has salary = 963,6$, work time = 37h:53m
+EmployeeName-51, type=Programmer has salary = 1912,41$, work time = 59h:30m
+EmployeeName-52, type=Programmer has salary = 1181,75$, work time = 35h:51m
+EmployeeName-53, type=Manager has salary = 5296,76$, work time = 62h:58m
+EmployeeName-54, type=Programmer has salary = 655,72$, work time = 17h:48m
+EmployeeName-55, type=Designer has salary = 998,66$, work time = 34h:18m
+EmployeeName-56, type=Designer has salary = 440,71$, work time = 15h:04m
+EmployeeName-57, type=Tester has salary = 207,33$, work time = 10h:21m
+EmployeeName-58, type=Manager has salary = 4285,18$, work time = 22h:15m
+EmployeeName-59, type=Tester has salary = 51,6$, work time = 2h:34m
+EmployeeName-60, type=Accountant has salary = 5000$, work time = 33h:35m
+EmployeeName-61, type=Designer has salary = 98,16$, work time = 3h:55m
+EmployeeName-62, type=Programmer has salary = 262,31$, work time = 6h:12m
+EmployeeName-63, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-64, type=Tester has salary = 239,72$, work time = 7h:28m
+EmployeeName-65, type=Manager has salary = 4053,76$, work time = 4h:30m
+EmployeeName-66, type=Manager has salary = 4000$, work time = 1h:58m
+EmployeeName-67, type=Tester has salary = 0$, work time = 0h:00m
+EmployeeName-68, type=Tester has salary = 0$, work time = 0h:00m
+EmployeeName-69, type=Tester has salary = 0$, work time = 0h:00m
+EmployeeName-70, type=Tester has salary = 0$, work time = 0h:00m
+EmployeeName-71, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-72, type=Designer has salary = 0$, work time = 0h:00m
+EmployeeName-73, type=Manager has salary = 4000$, work time = 0h:00m
+EmployeeName-74, type=Accountant has salary = 5000$, work time = 20h:56m
+EmployeeName-75, type=Director has salary = 10000$, work time = 0h:00m
+EmployeeName-76, type=Designer has salary = 0$, work time = 0h:00m
+Freelancer has salary = 1584814,39$, work time = 60165h:15m
+All salary = 1865578,54$, all work time = 66113h:32m
